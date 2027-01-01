@@ -31,7 +31,7 @@ Each quiz has 50 questions based on the lectures. Click *Show answer* under a qu
 
 ## Lecture recordings and notes
 
-Each folder has both the videos and the Colab notes.
+The Drive folders have the Colab notes and the videos for L01–L15. From L16 onwards, the videos are in [recordings](recordings/).
 
 | Topic | Lectures | Google Drive |
 |---|---|---|
