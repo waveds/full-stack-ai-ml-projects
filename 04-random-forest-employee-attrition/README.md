@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/waveds/full-stack-ai-ml-projects/blob/main/04-random-forest-employee-attrition/Solution_Attrition_Random_Forest.ipynb)
 
-**Files:** [dataset](data/hr_employee_attrition.csv) · [solution notebook](Solution_Attrition_Random_Forest.ipynb) · [lecture recordings and notes, L12](https://drive.google.com/drive/folders/1jLpFHf8PPabgtfNFOnTjDQ--Qn5aWTiF)
+**Files:** [dataset](data/hr_employee_attrition.csv) · [solution notebook](Solution_Attrition_Random_Forest.ipynb) · [lecture recordings and notes, L12 and L16](https://drive.google.com/drive/folders/1jLpFHf8PPabgtfNFOnTjDQ--Qn5aWTiF)
 
 ## Background
 
